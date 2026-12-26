@@ -1,0 +1,20 @@
+name: FreeLock
+version: 1.1.0
+main: ru.server.freelock.FreeLockPlugin
+api-version: 1.16
+author: ServerDev
+description: Бесплатная отмычка каждые 10 минут с ручным забором
+
+commands:
+  freelock:
+    description: Открывает меню бесплатной отмычки
+    usage: /freelock
+    permission: freelock.use
+
+permissions:
+  freelock.use:
+    description: Доступ к команде /freelock
+    default: true
+  freelock.admin:
+    description: Админ-права (reload)
+    default: op

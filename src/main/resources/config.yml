@@ -1,0 +1,59 @@
+cooldown-seconds: 600
+
+messages:
+  ready-notify: "&a&l[FreeLock] &fБесплатная отмычка готова! Пропиши &e/freelock&f, чтобы забрать её."
+  cooldown-notify: "&cСледующая бесплатная отмычка будет доступна через &e%time%&c."
+  received: "&a&l[FreeLock] &fТы получил: %reward%"
+  inventory-full: "&cИнвентарь полон! Освободи место и попробуй снова."
+  no-permission: "&cУ тебя нет прав на эту команду."
+
+rewards:
+  - id: "common"
+    material: TRIPWIRE_HOOK
+    name: "&a✦ ОБЫЧНАЯ ОТМЫЧКА ✦"
+    lore:
+      - "&7"
+      - "&fОткрывает обычные замки"
+      - "&7"
+    weight: 50
+    command: "say %player% забрал Обычную отмычку"
+
+  - id: "rare"
+    material: TRIPWIRE_HOOK
+    name: "&b✦ РЕДКАЯ ОТМЫЧКА ✦"
+    lore:
+      - "&7"
+      - "&fОткрывает редкие замки"
+      - "&7"
+    weight: 30
+    command: "say %player% забрал Редкую отмычку"
+
+  - id: "epic"
+    material: TRIPWIRE_HOOK
+    name: "&9✦ ЭПИЧЕСКАЯ ОТМЫЧКА ✦"
+    lore:
+      - "&7"
+      - "&fОткрывает эпические замки"
+      - "&7"
+    weight: 12
+    command: "say %player% забрал Эпическую отмычку"
+
+  - id: "legendary"
+    material: TRIPWIRE_HOOK
+    name: "&d✦ ЛЕГЕНДАРНАЯ ОТМЫЧКА ✦"
+    lore:
+      - "&7"
+      - "&fОткрывает легендарные замки"
+      - "&7"
+    weight: 6
+    command: "say %player% забрал Легендарную отмычку"
+
+  - id: "divine"
+    material: TRIPWIRE_HOOK
+    name: "&6&l★ БОЖЕСТВЕННАЯ ОТМЫЧКА ★"
+    lore:
+      - "&7"
+      - "&fОткрывает божественные замки"
+      - "&7"
+    weight: 2
+    command: "say %player% забрал Божественную отмычку"
